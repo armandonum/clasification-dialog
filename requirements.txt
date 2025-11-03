@@ -1,0 +1,6 @@
+transformers
+torch
+scikit-learn
+nltk
+numpy<2.0,>=1.26.4
+speechrecognition            
